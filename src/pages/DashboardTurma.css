@@ -1,0 +1,44 @@
+.dashboard-turma {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.dashboard-turma__header {
+    margin-bottom: 32px;
+}
+
+.dashboard-turma__header h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 8px;
+}
+
+.dashboard-turma__subtitle {
+    font-size: 14px;
+    color: var(--text-gray);
+}
+
+.dashboard-turma__placeholder {
+    background-color: white;
+    border-radius: 16px;
+    padding: 60px 40px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.dashboard-turma__icon {
+    font-size: 80px;
+    margin-bottom: 20px;
+}
+
+.dashboard-turma__placeholder p {
+    font-size: 16px;
+    color: var(--text-dark);
+    margin-bottom: 8px;
+}
+
+.dashboard-turma__hint {
+    font-size: 14px;
+    color: var(--text-gray);
+}
